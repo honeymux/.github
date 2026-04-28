@@ -7,7 +7,10 @@
 </p>
 </h1>
 <p align="center">
-  A new UX layer for the terminal, built on tmux
+  Reach terminal velocity.
   <br />
+  All of your agents, shells, and TUIs in one durable terminal workspace.
+</p>
+<p align="center">
   <strong><a href="https://hmx.dev">https://hmx.dev</a></strong>
 </p>
